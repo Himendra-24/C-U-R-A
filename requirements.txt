@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask-Cors==4.0.0
+Flask-SocketIO==5.3.6
+pymongo==4.7.2
+python-dotenv==1.0.1
+firebase-admin==6.5.0
+qrcode==7.4.2
+Pillow
+twilio==9.0.4
